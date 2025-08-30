@@ -1,69 +1,42 @@
-# React + TypeScript + Vite
+# 💸 FinanSys Interface
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**FinanSys Interface** é a aplicação front-end do FinanSys, responsável por fornecer uma interface intuitiva e responsiva para o gerenciamento financeiro pessoal.  
+Com ela, é possível visualizar categorias, transações, balanços e evolução financeira mensal de forma clara e prática.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tecnologias
 
-## Expanding the ESLint configuration
+Este projeto foi desenvolvido com as seguintes tecnologias:
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Axios](https://axios-http.com/)
+- [Firebase](https://firebase.google.com/) — **autenticação e/ou serviços do Firebase**
+- [React Toastify](https://fkhadra.github.io/react-toastify/introduction)
+- [Recharts](https://recharts.org/)
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+## 🛠️ Funcionalidades
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- **Categorias**
+  - Listar categorias existentes.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+- **Transações**
+  - Listar e cadastrar transações.
+  - Exibir balanço financeiro (receitas, despesas e saldo).
+  - Visualizar evolução financeira mensal em gráficos (Recharts).
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- **Experiência do Usuário**
+  - Autenticação via **Firebase** (configure os provedores no Console do Firebase).
+  - Notificações de feedback (sucesso/erro) com **React Toastify**.
+  - Ícones modernos com **Lucide React**.
+  - UI responsiva com **Tailwind CSS**.
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+## 🔗 Repositórios Relacionados
+
+- [FinanSys API  (Back-end)](https://github.com/nicolassaraivaa/FinanSys-api)
