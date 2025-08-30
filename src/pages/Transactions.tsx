@@ -10,7 +10,7 @@ import Button from "../components/Button";
 import { formatCurrency, formatDate } from "../utils/formatter";
 import { toast } from "react-toastify";
 
-const Transactions = () => {
+const Transaction = () => {
     const currentDate = new Date()
     const [year, setYear] = useState<number>(currentDate.getFullYear())
     const [month, setMonth] = useState<number>(currentDate.getMonth() + 1)
@@ -231,4 +231,4 @@ const Transactions = () => {
     )
 }
 
-export default Transactions;
+export default Transaction;

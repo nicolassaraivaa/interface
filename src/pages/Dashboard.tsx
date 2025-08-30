@@ -6,17 +6,13 @@ import Card from "../components/Card"
 import { ArrowUp, Calendar, TrendingUp, Wallet } from "lucide-react"
 import { formatCurrency } from "../utils/formatter"
 import { ResponsiveContainer, PieChart, Pie, Cell, Tooltip, BarChart, CartesianGrid, XAxis, YAxis, Legend, Bar } from "recharts"
+import type { PieLabelProps } from "recharts/types/polar/Pie"
 
 const iniitialSummary: TransactionSummary = {
     totalIncome: 0,
     totalExpenses: 0,
     balance: 0,
     expensesByCategory: []
-}
-
-interface ChartLabelProps {
-    categoryName: string;
-    percent: number;
 }
 
 const Dashboard = () => {
@@ -45,9 +41,10 @@ const Dashboard = () => {
         loadTransactionsMonthly()
     }, [month, year])
 
-    const renderPieLabel = ({ categoryName, percent }: ChartLabelProps): string => {
-        return `${categoryName}: ${(percent * 100).toFixed(1)}%`
-    }
+    const renderPieLabel = (props: PieLabelProps) => {
+    const { percent, payload } = props
+    return `${payload.categoryName}: ${(percent! * 100).toFixed(1)}%`
+}
 
     const formatToolTipValue = (value: number | string): string => {
         return formatCurrency(typeof value === 'number' ? value : 0)
