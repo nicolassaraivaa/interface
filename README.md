@@ -25,7 +25,7 @@ Este projeto foi desenvolvido com as seguintes tecnologias:
   - Listar categorias existentes.
 
 - **Transações**
-  - Listar e cadastrar transações.
+  - Listar, deletar e cadastrar transações.
   - Exibir balanço financeiro (receitas, despesas e saldo).
   - Visualizar evolução financeira mensal em gráficos (Recharts).
 
